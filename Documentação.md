@@ -39,7 +39,7 @@ print_r($tags);
 
 /*
 array:1 [
-  0 => "<td style='width: 101.6mm;height: 33.9mm;border: 0.1mm solid black;padding: 10;vertical-align: top;'><span style='margin: 0mm;padding: 0mm;float: left;'>TAG 1</span><span style='margin: 0mm;padding: 0mm;float: right;'>tag</span></td>"
+  0 => "<td style='width: 101.6mm;height: 33.9mm;border: 0.1mm solid black;padding: 10;vertical-align: top;'><span style='margin: 0mm;padding: 0mm;float: left;'>tag</span></td>"
 ]
 */
 ?>
