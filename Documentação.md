@@ -1,6 +1,6 @@
 Classe Pimaco é a classe principal onde vamos colocar todas as nossas etiquetas(tag) e responsavel por carregar todas informações dos templates.
 
-#Entancando o objeto Pimaco
+##Entancando o objeto Pimaco
 Ao estanciar o objeto Pimaco você precisa passar o template a ser utilizado, todos os templates estão na pasta template e podem ser identificados pelos códigos da própria Pimaco.
 ```php
 <?php
@@ -8,10 +8,39 @@ $pimaco = new Pimaco('6182');
 ?>
 ```
 
-#Carregando templates de outro lugar
+##Carregando templates de outro lugar
 Você pode ter seus próprios templates e apontar para classe o caminho como no exemplo abaixo
 ```php
 <?php
 $pimaco = new Pimaco('6182','caminho_do_template');
+?>
+```
+
+## Métodos
+###addTags
+addTags – a responsavel por adicionar um objeto Tag para dentro da Pimaco
+```php
+<?php
+$tag = new Tag('tag');
+$pimaco = new Pimaco('6182');
+$pimaco->tag($tag)
+?>
+```
+###getTags 
+getTags – Retorna no formado de array dos as tags adicionadas atualmente
+```php
+<?php
+
+$tag = new Tag('tag');
+$pimaco = new Pimaco('6182');
+$pimaco->tag($tag);
+$tags = $pimaco->getTags();
+print_r($tags);
+
+/*
+array:1 [
+  0 => "<td style='width: 101.6mm;height: 33.9mm;border: 0.1mm solid black;padding: 10;vertical-align: top;'><span style='margin: 0mm;padding: 0mm;float: left;'>TAG 1</span><span style='margin: 0mm;padding: 0mm;float: right;'>tag</span></td>"
+]
+*/
 ?>
 ```
