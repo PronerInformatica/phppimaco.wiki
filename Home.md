@@ -1,1 +1,1 @@
-a
+Bem-vindo a PHPPimaco, está biblioteca foi criada para facilitar a impressão de etiquetas seguindo os formatos das etiquetas da Pimaco
