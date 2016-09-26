@@ -17,3 +17,18 @@ $pimaco->addTag($tag);
 $pimaco->output();
 ?>
 ```
+
+##Exemplo
+```php
+<?php
+use Proner\PhpPimaco\Tag;
+use Proner\PhpPimaco\Pimaco;
+
+$tag = new Tag();
+$tag->p("TAG 1");
+
+$pimaco = new Pimaco('6182');
+$pimaco->addTag($tag);
+$pimaco->output();
+?>
+```
