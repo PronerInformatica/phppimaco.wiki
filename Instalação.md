@@ -7,5 +7,4 @@ ou adicione isso ao require do seu composer.json
 "require":{
     "proner/phppimaco": "dev-master"
 }
-composer require proner/phppimaco
 ```
