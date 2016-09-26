@@ -44,3 +44,29 @@ array:1 [
 */
 ?>
 ```
+
+###render
+render – Este método é responsável por montar e rotornar o HTML de toda página
+```php
+<?php
+$tag = new Tag('tag');
+$pimaco = new Pimaco('6182');
+$pimaco->tag($tag)
+$html = $pimaco->render();
+
+/*
+<table cellspacing='0' cellpadding='0'><tr><td style='width: 101.6mm;height: 33.9mm;border: 0.1mm solid black;padding: 10;vertical-align: top;'><span style='margin: 0mm;padding: 0mm;float: left;'>tag</span></td></tr></table>
+*/
+?>
+```
+
+###output
+output - Aqui retorna já em tela o seu PDF pronto
+```php
+<?php
+$tag = new Tag('tag');
+$pimaco = new Pimaco('6182');
+$pimaco->tag($tag)
+$pimaco->output();
+?>
+```
