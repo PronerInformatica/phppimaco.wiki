@@ -39,7 +39,7 @@ print_r($tags);
 
 /*
 array:1 [
-  0 => "<td style='width: 101.6mm;height: 33.9mm;border: 0.1mm solid black;padding: 10;vertical-align: top;'><span style='margin: 0mm;padding: 0mm;float: left;'>tag</span></td>"
+  0 => "<div style='float: left;width: 101.6mm;height: 33.9mm;border: 0.1mm solid black;'><span style='margin: 0mm;padding: 0mm;'>tag</span></div>"
 ]
 */
 ?>
@@ -68,7 +68,7 @@ $pimaco->addTag($tag)
 $html = $pimaco->render();
 
 /*
-<table cellspacing='0' cellpadding='0'><tr><td style='width: 101.6mm;height: 33.9mm;border: 0.1mm solid black;padding: 10;vertical-align: top;'><span style='margin: 0mm;padding: 0mm;float: left;'>tag</span></td></tr></table>
+<div style='float: left;width: 101.6mm;height: 33.9mm;border: 0.1mm solid black;'><span style='margin: 0mm;padding: 0mm;'>tag</span></div><div style='float: right;width: 101.6mm;height: 33.9mm;border: 0.1mm solid black;'><span style='margin: 0mm;padding: 0mm;'></span></div>
 */
 ?>
 ```
