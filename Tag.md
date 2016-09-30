@@ -3,9 +3,11 @@ Classe Tag a classe onde vamos criar as nossas etiquetas(tag) e vai ser ela que 
 ## __construct
 Ao instanciar o objeto Tag você pode passar como parâmetro uma string para criar uma tag rapidamente, mas esse parâmetro é opcional
 ### parâmetros
-* Conteúdo (string)(ppcional)
+* Conteúdo (string)(opcional)
 ```php
 <?php
+use Proner\PhpPimaco\Tag;
+
 $tag = new Tag();
 
 $tag = new Tag('primeira tag'); // Parâmetro opcional
@@ -19,6 +21,8 @@ Este método é responsável por carregar as definições da etiqueta presentes 
 * Caminho absoluto a onde se encontra o arquivo de template (string)
 ```php
 <?php
+use Proner\PhpPimaco\Tag;
+
 $template = "6182.json";
 $path = dirname(__DIR__) . "/templates/";
 
@@ -44,7 +48,33 @@ Este método defini o espaçamento interno da etiqueta em milímetros. Este espa
 * tamanho do espaçamento a ser definido (int)
 ```php
 <?php
+use Proner\PhpPimaco\Tag;
+
 $tag = new Tag();
 $tag->setPadding(4);
 ?>
 ```
+
+## addP()
+Este método adiciona um parágrafo na etiqueta
+### parâmetros
+* Parágrafo (Objeto Proner\PhpPimaco\P)
+```php
+<?php
+use Proner\PhpPimaco\Tag;
+use Proner\PhpPimaco\P;
+
+$p = new P('texto')
+
+$tag = new Tag();
+$tag->addP($p);
+?>
+```
+
+## p()
+Este método tem o mesmo objetivo do método addP() mas de um forma mais pratica para criar os parágrafos na etiqueta
+### parâmetros
+* Conteúdo (string)
+
+### retorno
+* Objeto Proner\PhpPimaco\P
