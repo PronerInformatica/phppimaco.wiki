@@ -14,7 +14,6 @@ use Proner\PhpPimaco\Tag;
 $tag = new Tag();
 
 $tag = new Tag('primeira tag'); // Parâmetro opcional
-?>
 ```
 
 ## loadConfig
@@ -34,7 +33,6 @@ $path = dirname(__DIR__) . "/templates/";
 
 $tag = new Tag();
 $tag->loadConfig($template,$path);
-?>
 ```
 
 ## setSize
@@ -48,7 +46,6 @@ Este método defini tamanho da fonte da etiqueta em milímetros.
 <?php
 $tag = new Tag();
 $tag->setSize(4);
-?>
 ```
 
 ## setPadding
@@ -64,7 +61,6 @@ use Proner\PhpPimaco\Tag;
 
 $tag = new Tag();
 $tag->setPadding(4);
-?>
 ```
 
 ## addP()
@@ -83,7 +79,6 @@ $p = new P('texto')
 
 $tag = new Tag();
 $tag->addP($p);
-?>
 ```
 
 ## p
@@ -99,7 +94,6 @@ use Proner\PhpPimaco\Tag;
 
 $tag = new Tag();
 $tag->p('texto');
-?>
 ```
 
 ## render
@@ -121,5 +115,4 @@ echo $html;
 /*Tela
 <div><div style='padding: 0mm;'><span style='margin: 0mm;padding: 0mm;'>texto</span></div></div>
 */
-?>
 ```
