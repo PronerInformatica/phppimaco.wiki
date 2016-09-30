@@ -117,7 +117,7 @@ $tag = new Tag();
 $tag->p('texto');
 $html = $tag->render();
 
-echo $html
+echo $html;
 /*Tela
 <div><div style='padding: 0mm;'><span style='margin: 0mm;padding: 0mm;'>texto</span></div></div>
 */
