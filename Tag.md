@@ -4,6 +4,9 @@ Classe Tag a classe onde vamos criar as nossas etiquetas(tag) e vai ser ela que 
 Ao instanciar o objeto Tag você pode passar como parâmetro uma string para criar uma tag rapidamente, mas esse parâmetro é opcional
 ### parâmetros
 * Conteúdo (string)(opcional)
+
+### retorno
+* NULL
 ```php
 <?php
 use Proner\PhpPimaco\Tag;
@@ -19,6 +22,9 @@ Este método é responsável por carregar as definições da etiqueta presentes 
 ### parâmetros
 * Arquivo do template (string)
 * Caminho absoluto a onde se encontra o arquivo de template (string)
+
+### retorno
+* NULL
 ```php
 <?php
 use Proner\PhpPimaco\Tag;
@@ -35,6 +41,9 @@ $tag->loadConfig($template,$path);
 Este método defini tamanho da fonte da etiqueta em milímetros.
 ### parâmetros
 * tamanho da fonte a ser definido (int)
+
+### retorno
+* Objeto Proner\PhpPimaco\Tag
 ```php
 <?php
 $tag = new Tag();
@@ -46,6 +55,9 @@ $tag->setSize(4);
 Este método defini o espaçamento interno da etiqueta em milímetros. Este espaçamento vai ficar para o topo, direita, embaixo e esquerda.
 ### parâmetros
 * tamanho do espaçamento a ser definido (int)
+
+### retorno
+* Objeto Proner\PhpPimaco\Tag
 ```php
 <?php
 use Proner\PhpPimaco\Tag;
@@ -59,6 +71,9 @@ $tag->setPadding(4);
 Este método adiciona um parágrafo na etiqueta
 ### parâmetros
 * Parágrafo (Objeto Proner\PhpPimaco\P)
+
+### retorno
+* Objeto Proner\PhpPimaco\P
 ```php
 <?php
 use Proner\PhpPimaco\Tag;
@@ -71,10 +86,40 @@ $tag->addP($p);
 ?>
 ```
 
-## p()
+## p
 Este método tem o mesmo objetivo do método addP() mas de um forma mais pratica para criar os parágrafos na etiqueta
 ### parâmetros
 * Conteúdo (string)
 
 ### retorno
 * Objeto Proner\PhpPimaco\P
+```php
+<?php
+use Proner\PhpPimaco\Tag;
+
+$tag = new Tag();
+$tag->p('texto');
+?>
+```
+
+## render
+Este método retorna o HTML da etiqueta pronto. Observação: Este método é disparado pela Classe Pimaco, então precisa se preocupar com esse método.
+### parâmetros
+* Lado (string)(Opcional)
+
+### retorno
+* O HTML da Etiqueta (String)
+```php
+<?php
+use Proner\PhpPimaco\Tag;
+
+$tag = new Tag();
+$tag->p('texto');
+$html = $tag->render();
+
+echo $html
+/*Tela
+<div><div style='padding: 0mm;'><span style='margin: 0mm;padding: 0mm;'>texto</span></div></div>
+*/
+?>
+```
