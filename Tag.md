@@ -63,6 +63,22 @@ $tag = new Tag();
 $tag->setPadding(4);
 ```
 
+## setBorder
+Este método defini a borda da etiqueta em milímetros.
+### parâmetros
+* tamanho do espaçamento a ser definido (int)
+
+### retorno
+* Objeto Proner\PhpPimaco\Tag
+```php
+<?php
+use Proner\PhpPimaco\Tag;
+
+$tag = new Tag();
+$tag->setBorder(0.1);
+```
+
+
 ## addP()
 Este método adiciona um parágrafo na etiqueta
 ### parâmetros
