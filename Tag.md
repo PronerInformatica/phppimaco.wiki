@@ -129,6 +129,6 @@ $html = $tag->render();
 
 echo $html;
 /*Tela
-<div><div style='padding: 0mm;'><span style='margin: 0mm;padding: 0mm;'>texto</span></div></div>
+<div><div style='padding: 0mm;'><span>texto</span></div></div>
 */
 ```
