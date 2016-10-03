@@ -28,7 +28,7 @@ $p->setSize(4);
 ```
 
 ## b()
-Este método aplica o stilo negrito ao parágrafo.
+Este método aplica o estilo negrito ao parágrafo.
 ### parâmetros
 * NULL
 
