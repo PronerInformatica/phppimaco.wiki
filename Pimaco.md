@@ -17,7 +17,7 @@ $pimaco = new Pimaco('6182','caminho_do_template');
 ```
 
 ## Métodos
-###addTag
+###addTag()
 addTag – a responsavel por adicionar um objeto Tag para dentro da Pimaco
 ```php
 <?php
@@ -26,7 +26,7 @@ $pimaco = new Pimaco('6182');
 $pimaco->addTag($tag)
 ?>
 ```
-###getTags 
+###getTags()
 getTags – Retorna no formado de array dos as tags adicionadas atualmente
 ```php
 <?php
@@ -45,7 +45,7 @@ array:1 [
 ?>
 ```
 
-###jump
+###jump()
 jump – Adiciona etiquetas vazias
 ```php
 <?php
@@ -58,7 +58,7 @@ $pimaco->output();
 ?>
 ```
 
-###render
+###render()
 render – Este método é responsável por montar e retornar o HTML de toda página
 ```php
 <?php
@@ -73,7 +73,7 @@ $html = $pimaco->render();
 ?>
 ```
 
-###output
+###output()
 output - Aqui retorna já em tela o seu PDF pronto
 ```php
 <?php
