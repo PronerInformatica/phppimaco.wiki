@@ -5,4 +5,5 @@
 ## Documentação
 * [[Pimaco]]
 * [[Tag]]
+* [[Tags/Barcode]]
 * [[Tags/P]]
