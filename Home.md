@@ -7,6 +7,10 @@ A biblioteca funciona com Templates, são arquivos JSON  onde ficam as todas dim
 * 6182
 * 6282
 * 62582
+* A4056
+* A4256
+* A4356
+* A4056R
 
 ## Templates Testados
 * 6182
