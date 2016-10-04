@@ -1,6 +1,6 @@
 Classe P é a classe onde conseguimos criar parágrafos dentro das Etiquetas
 
-## __construct
+## __construct()
 Ao instanciar o objeto P você pode passar como parâmetro uma string para criar uma paragrafo rapidamente.
 ### parâmetros
 * Conteúdo (string)(opcional)
@@ -14,7 +14,7 @@ use Proner\PhpPimaco\Tags\P;
 $p = new P('texto');
 ```
 
-## setSize
+## setSize()
 Este método defini tamanho da fonte do parágrafos em milímetros.
 ### parâmetros
 * tamanho da fonte a ser definido (int)
@@ -57,7 +57,7 @@ $p = new P('texto');
 $p->br();
 ```
 
-## render
+## render()
 Este método retorna o HTML do parágrafo pronto. Observação: Este método é disparado pela Classe Tag, então precisa se preocupar com esse método.
 ### parâmetros
 * NULL
