@@ -45,6 +45,7 @@ Ao instanciar o objeto Barcode você pode passar como parâmetro uma string para
 use Proner\PhpPimaco\Tags\Barcode;
 
 $barcode = new Barcode('123456789');
+$barcode = new Barcode('123456789','TYPE_CODE_93'); // COM PARÂMETRO
 ```
 
 ## setWidth()
