@@ -1,4 +1,4 @@
-Classe P é a classe onde conseguimos criar barcode dentro das Etiquetas
+Classe Barcode é a classe onde conseguimos criar barcode dentro das Etiquetas
 
 ## Tipo de Barcode aceitos
 * TYPE_CODE_39
