@@ -6,4 +6,5 @@
 * [[Pimaco]]
 * [[Tag]]
 * [[Tags/Barcode]]
+* [[Tags/Img]]
 * [[Tags/P]]
