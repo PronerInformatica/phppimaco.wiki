@@ -109,6 +109,21 @@ $barcode = new Barcode('123456789');
 $barcode->setAlign('left');
 ```
 
+## br()
+Este método adiciona uma quebra de linha ao barcode.
+### parâmetros
+* NULL
+
+### retorno
+* Objeto Proner\PhpPimaco\Tags\Barcode
+```php
+<?php
+use Proner\PhpPimaco\Tags\Barcode;
+
+$barcode = new Barcode('123456789');
+$barcode->br();
+```
+
 ## render()
 Este método retorna o HTML do parágrafo pronto. Observação: Este método é disparado pela Classe Tag, então precisa se preocupar com esse método.
 ### parâmetros
