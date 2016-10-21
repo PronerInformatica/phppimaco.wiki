@@ -103,7 +103,7 @@ Este método retorna o HTML do parágrafo pronto. Observação: Este método é 
 
 ### retorno
 ### retorno
-* O HTML do (String)
+* O HTML da (String)
 ```php
 <?php
 use Proner\PhpPimaco\Tags\Img;
