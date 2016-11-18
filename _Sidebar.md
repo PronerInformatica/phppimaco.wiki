@@ -8,3 +8,4 @@
 * [[Tags/Barcode]]
 * [[Tags/Img]]
 * [[Tags/P]]
+* [[Tags/QrCode]]
